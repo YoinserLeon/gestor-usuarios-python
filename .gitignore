@@ -1,12 +1,7 @@
-# Variables de entorno reales
 .env
-
-# Entorno virtual y caché de Python
 venv/
 .venv/
 __pycache__/
 *.py[cod]
-
-# Sistema y editores
 .DS_Store
 .vscode/
